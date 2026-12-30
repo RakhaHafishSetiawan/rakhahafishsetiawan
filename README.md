@@ -27,6 +27,25 @@
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
 
+## Certifications
+
+<table>
+  <tr>
+    <td valign="middle">
+      <img height="240" alt="Third Certificate" src="https://github.com/user-attachments/assets/12d6a6f1-5db8-4c5b-b432-2c1c6d163881" />
+    </td>
+    <td valign="middle">
+      <a href="https://www.testdome.com/certificates/767c19dbc68e45009b35b8aa52b6a875">
+        <img height="240" alt="TestDome SQL Certificate" src="https://github.com/user-attachments/assets/644bf9ac-f12f-4ff0-8d20-4ef81f51c25e" />
+      </a>
+    </td>
+    <td valign="middle">
+      <img height="240" alt="Databricks Accredited Lakehouse Fundamentals Certificate" src="https://github.com/user-attachments/assets/82dde9bb-0d79-461a-baf6-957b165fffae" />
+    </td>
+  </tr>
+</table>
+
+
 ## Publications and Patents
 
 ### Articles
