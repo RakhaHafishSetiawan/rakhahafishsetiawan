@@ -10,6 +10,8 @@
 
 
 # 📚 Publications and Patents:
+• 📄 **Connected but not converting: a structural test of the digital divide Cascade across 514 Indonesian regions** - Cogent Social Sciences 2026 - [https://www.tandfonline.com/doi/full/10.1080/10572317.2026.2742291#abstract](https://www.tandfonline.com/doi/full/10.1080/23311886.2026.2763198) <br><br>
+• 📄 **The Evolution of Bibliometric Research by Indonesian-Affiliated Scholars** - The International Library and Information Review 2026 - https://www.tandfonline.com/doi/full/10.1080/10572317.2026.2742291#abstract <br><br>
 • 📄 **Homophily in Southeast Asian University Collaborations: Evaluating Internationalization and Collaboration Through Bibliometric Collaboration Data** - Cogent Education 2025 - [https://www.tandfonline.com/doi/full/10.1080/2331186X.2025.2590867](https://www.tandfonline.com/doi/full/10.1080/2331186X.2025.2590867) <br><br>
 • 📄 **Automatic Humidity Monitoring System for Archive Preservation: Integration of Arduino with ISO 11799:2016 Standard - Knowledge Garden 2025** - [https://jkg.ub.ac.id/index.php/jkg/article/view/30/25](https://jkg.ub.ac.id/index.php/jkg/article/view/30/25) <br><br>
 • 📄 **INKLUSIVITAS GENDER DALAM TOP MANAGEMENT PADA PERGURUAN TINGGI NEGERI DI INDONESIA** - Mediasosian 2024 - [https://hal.science/hal-04564318v1/document](https://hal.science/hal-04564318v1/document) <br><br>
