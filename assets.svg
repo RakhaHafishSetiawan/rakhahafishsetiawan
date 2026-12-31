@@ -11,6 +11,7 @@
   <rect x="0.5" y="0.5" width="499" height="189" rx="14" fill="none" stroke="#D5D8DA"/>
 
   <!-- header -->
+  <text x="28" y="34" font-size="11" font-weight="700" letter-spacing="3" fill="#FF6C00">RESEARCH IMPACT</text>
   <text x="28" y="60" font-size="20" font-weight="700" font-family="Georgia, 'Times New Roman', serif" fill="#4F5B62">Rakha Hafish Setiawan</text>
   <text x="28" y="79" font-size="12" fill="#7B858B">PT Node Solusi Technology · Jakarta, Indonesia</text>
 
