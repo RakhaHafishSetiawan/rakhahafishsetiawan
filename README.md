@@ -1,10 +1,8 @@
 <h1 align="center">Rakha Hafish Setiawan</h1>
 <h3 align="center">Library and Information Science graduate, data engineer, and research support</h3>
 <p align="center">
-  Full-time engineer and part-time research support bridging academic research and real-world analytics. Focused on information systems, data engineering, and digital transformation. Building open-source-based systems and on-premise infrastructure that support data sovereignty and better decisions. Analytical, collaborative, and always learning.
+  Full-time engineer and part-time researcher with a systems-thinking approach to bridging academic research and real-world analytics. Focused on information systems, data engineering, and digital transformation—designing open-source tools and on-premise infrastructure for data sovereignty, traceability, and resilient decisions. Collaborative and always learning.
 </p>
-
-</break>
 
 <p align="center">
   <a href="https://github.com/RakhaHafishSetiawan"><img src="https://img.shields.io/badge/Infra_Projects-GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=1F2937" alt="GitHub" /></a>
