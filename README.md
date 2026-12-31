@@ -32,9 +32,6 @@
 
 ---
 
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
 ### Research Impact
 [![Research Impact](assets.svg)](https://www.scopus.com/authid/detail.uri?authorId=60214691490)
 
