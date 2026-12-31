@@ -36,11 +36,8 @@
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 ### Research Impact
+[![Research Impact](assets.svg)](https://www.scopus.com/authid/detail.uri?authorId=60214691490)
 
-| Metric | Value |
-|---|---|
-| **Profiles** | [![Scopus](https://img.shields.io/badge/Scopus-E9711C?style=for-the-badge&logo=scopus&logoColor=white)](https://www.scopus.com/authid/detail.uri?authorId=60214691490) [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-5501-6854) |
-| **Metrics** | ![Documents](https://img.shields.io/badge/Documents-3-E9711C?style=for-the-badge&logo=scopus&logoColor=white) ![Citations](https://img.shields.io/badge/Citations-2-E9711C?style=for-the-badge&logo=scopus&logoColor=white) ![h-index](https://img.shields.io/badge/h--index-1-E9711C?style=for-the-badge&logo=scopus&logoColor=white) |
 
 ## Certifications
 
