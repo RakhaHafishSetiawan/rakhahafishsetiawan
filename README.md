@@ -33,7 +33,7 @@
 ---
 
 ### Research Impact
-[![Research Impact](assets.svg)](https://www.scopus.com/authid/detail.uri?authorId=60214691490)
+[![Scopus Profile](assets.svg)](https://www.scopus.com/authid/detail.uri?authorId=60214691490)
 
 
 ## Publications and Patents
