@@ -45,6 +45,24 @@
   </tr>
 </table>
 
+## My Debute and Talks
+
+<table>
+<tr>
+<td valign="middle">
+<img height="300" alt="Debut Photo 1" src="https://github.com/user-attachments/assets/63fd365c-7a1a-48e8-aaf9-2c04158a9803" />
+</td>
+<td valign="middle">
+<img height="300" alt="Debut Photo 2" src="https://github.com/user-attachments/assets/8cc67944-066e-44a6-8d16-7279cfcb668e" />
+</td>
+<td valign="middle">
+<img height="300" alt="Debut Photo 3" src="https://github.com/user-attachments/assets/54a04b57-0aa2-4a51-95c3-58c7c7e48755" />
+</td>
+</tr>
+</table>
+
+
+
 
 ## Publications and Patents
 
