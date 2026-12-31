@@ -1,5 +1,5 @@
 <h1 align="center">Rakha Hafish Setiawan</h1>
-<h3 align="center">Library and Information Science graduate and data engineer</h3>
+<h3 align="center">Library and Information Science graduate, data engineer, and research support</h3>
 
 ## About
 
@@ -26,6 +26,15 @@
 | **Cloud & Infrastructure** | ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white) ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white) ![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) ![Lenovo](https://img.shields.io/badge/ThinkCentre_M700_Tiny-E2231A?style=for-the-badge&logo=lenovo&logoColor=white) |
 
 ## Statistics
+
+### GitHub Contribution
+![](https://streak-stats.demolab.com/?user=RakhaHafishSetiawan&theme=dark&hide_border=false) 
+
+---
+
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
 ### Research Impact
 
 | Metric | Value |
