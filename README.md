@@ -5,13 +5,26 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RakhaHafishSetiawan"><img src="https://img.shields.io/badge/Infra_Projects-GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=1F2937" alt="GitHub" /></a>
-  <a href="https://huggingface.co/rakhahafishsetiawan"><img src="https://img.shields.io/badge/AI%2FLLM_Projects-Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=FFD21E&labelColor=1F2937" alt="Hugging Face" /></a>
-  <a href="https://orcid.org/0009-0002-5501-6854"><img src="https://img.shields.io/badge/Publications_%26_Patents-ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white&labelColor=1F2937" alt="ORCID" /></a>
-  <a href="https://www.linkedin.com/in/rakha-hafish-setiawan-5a3a06236/"><img src="https://img.shields.io/badge/Experience-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1F2937" alt="LinkedIn" /></a>
-  <a href="https://credentials.databricks.com/bb352eb9-d604-4bf3-b8ba-bb1788ed3945#acc.XPwBaRb7"><img src="https://img.shields.io/badge/Certification-Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white&labelColor=1F2937" alt="Databricks Accreditation" /></a>
+  <a href="https://github.com/RakhaHafishSetiawan">
+    <img src="https://img.shields.io/badge/Infra_Projects-GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=1F2937" alt="GitHub" />
+  </a>
+  <a href="https://huggingface.co/rakhahafishsetiawan">
+    <img src="https://img.shields.io/badge/AI%2FLLM_Projects-Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=FFD21E&labelColor=1F2937" alt="Hugging Face" />
+  </a>
+  <a href="https://orcid.org/0009-0002-5501-6854">
+    <img src="https://img.shields.io/badge/Publications_%26_Patents-ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white&labelColor=1F2937" alt="ORCID" />
+  </a>
+  <a href="https://www.scopus.com/authid/detail.uri?authorId=60214691500">
+    <img src="https://img.shields.io/badge/Impact-Scopus-E9711C?style=for-the-badge&logo=elsevier&logoColor=white&labelColor=1F2937" alt="Scopus" />
+  </a>
+  <a href="https://www.linkedin.com/in/rakha-hafish-setiawan-5a3a06236/">
+    <img src="https://img.shields.io/badge/Experience-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1F2937" alt="LinkedIn" />
+  </a>
+  <a href="https://credentials.databricks.com/bb352eb9-d604-4bf3-b8ba-bb1788ed3945#acc.XPwBaRb7">
+    <img src="https://img.shields.io/badge/Certification-Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white&labelColor=1F2937" alt="Databricks Accreditation" />
+  </a>
 </p>
-  
+
 # Tech Stack
 
 | Category | Tech |
