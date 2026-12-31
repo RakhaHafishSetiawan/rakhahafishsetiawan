@@ -1,5 +1,5 @@
 <h1 align="center">Rakha Hafish Setiawan</h1>
-<h3 align="center">Library and Information Science graduate, data engineer, and research support</h3>
+<h3 align="center">Brawijaya University graduate, data engineer, and research support</h3>
 <p align="center">
   Full-time engineer and part-time researcher with a systems-thinking approach to bridging academic research and real-world analytics. Focused on information systems, data engineering, and digital transformation—designing open-source tools and on-premise infrastructure for data sovereignty, traceability, and resilient decisions. Collaborative and always learning.
 </p>
