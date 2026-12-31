@@ -1,46 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="190" viewBox="0 0 500 190" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0F172A"/>
-      <stop offset="1" stop-color="#1E1B4B"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#F59E0B"/>
-      <stop offset="1" stop-color="#EF4444"/>
-    </linearGradient>
     <clipPath id="card"><rect width="500" height="190" rx="14"/></clipPath>
   </defs>
 
   <g clip-path="url(#card)">
-    <rect width="500" height="190" fill="url(#bg)"/>
-    <rect width="6" height="190" fill="url(#accent)"/>
+    <rect width="500" height="190" fill="#FFFFFF"/>
+    <rect x="0" y="178" width="500" height="12" fill="#4F5B62"/>
+    <rect x="0" y="0" width="6" height="178" fill="#FF6C00"/>
   </g>
-  <rect x="0.5" y="0.5" width="499" height="189" rx="14" fill="none" stroke="#334155"/>
+  <rect x="0.5" y="0.5" width="499" height="189" rx="14" fill="none" stroke="#D5D8DA"/>
 
   <!-- header -->
-  <text x="28" y="34" font-size="11" font-weight="700" letter-spacing="3" fill="#F59E0B">RESEARCH IMPACT</text>
-  <text x="28" y="60" font-size="19" font-weight="700" fill="#F8FAFC">Rakha Hafish Setiawan</text>
-  <text x="28" y="79" font-size="12" fill="#94A3B8">PT Node Solusi Technology · Jakarta, Indonesia</text>
+  <text x="28" y="60" font-size="20" font-weight="700" font-family="Georgia, 'Times New Roman', serif" fill="#4F5B62">Rakha Hafish Setiawan</text>
+  <text x="28" y="79" font-size="12" fill="#7B858B">PT Node Solusi Technology · Jakarta, Indonesia</text>
 
   <!-- source pill -->
-  <rect x="396" y="18" width="76" height="22" rx="11" fill="#E9711C" fill-opacity="0.15" stroke="#E9711C"/>
-  <text x="434" y="33" text-anchor="middle" font-size="11" font-weight="600" fill="#F59E0B">Scopus</text>
+  <rect x="396" y="18" width="76" height="22" rx="11" fill="#FF6C00" fill-opacity="0.1" stroke="#FF6C00"/>
+  <text x="434" y="33" text-anchor="middle" font-size="11" font-weight="600" fill="#E65F00">Scopus</text>
 
   <!-- tile 1 -->
-  <rect x="28" y="100" width="138" height="64" rx="10" fill="#1E293B"/>
-  <rect x="28" y="100" width="138" height="4" rx="2" fill="#F59E0B"/>
-  <text x="44" y="136" font-size="28" font-weight="700" fill="#F8FAFC">3</text>
-  <text x="44" y="154" font-size="10" font-weight="600" letter-spacing="1.5" fill="#94A3B8">DOCUMENTS</text>
+  <rect x="28" y="96" width="138" height="64" rx="10" fill="#F3F4F5"/>
+  <rect x="28" y="96" width="138" height="4" rx="2" fill="#FF6C00"/>
+  <text x="44" y="132" font-size="28" font-weight="700" font-family="Georgia, 'Times New Roman', serif" fill="#4F5B62">3</text>
+  <text x="44" y="150" font-size="10" font-weight="600" letter-spacing="1.5" fill="#7B858B">DOCUMENTS</text>
 
   <!-- tile 2 -->
-  <rect x="181" y="100" width="138" height="64" rx="10" fill="#1E293B"/>
-  <rect x="181" y="100" width="138" height="4" rx="2" fill="#38BDF8"/>
-  <text x="197" y="136" font-size="28" font-weight="700" fill="#F8FAFC">2</text>
-  <text x="197" y="154" font-size="10" font-weight="600" letter-spacing="1.5" fill="#94A3B8">CITATIONS</text>
+  <rect x="181" y="96" width="138" height="64" rx="10" fill="#F3F4F5"/>
+  <rect x="181" y="96" width="138" height="4" rx="2" fill="#4F5B62"/>
+  <text x="197" y="132" font-size="28" font-weight="700" font-family="Georgia, 'Times New Roman', serif" fill="#4F5B62">2</text>
+  <text x="197" y="150" font-size="10" font-weight="600" letter-spacing="1.5" fill="#7B858B">CITATIONS</text>
 
   <!-- tile 3 -->
-  <rect x="334" y="100" width="138" height="64" rx="10" fill="#1E293B"/>
-  <rect x="334" y="100" width="138" height="4" rx="2" fill="#34D399"/>
-  <text x="350" y="136" font-size="28" font-weight="700" fill="#F8FAFC">1</text>
-  <text x="350" y="154" font-size="10" font-weight="600" letter-spacing="1.5" fill="#94A3B8">H-INDEX</text>
+  <rect x="334" y="96" width="138" height="64" rx="10" fill="#F3F4F5"/>
+  <rect x="334" y="96" width="138" height="4" rx="2" fill="#FF6C00"/>
+  <text x="350" y="132" font-size="28" font-weight="700" font-family="Georgia, 'Times New Roman', serif" fill="#4F5B62">1</text>
+  <text x="350" y="150" font-size="10" font-weight="600" letter-spacing="1.5" fill="#7B858B">H-INDEX</text>
 </svg>
