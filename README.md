@@ -1,14 +1,19 @@
 <h1 align="center">Rakha Hafish Setiawan</h1>
 <h3 align="center">Library and Information Science graduate, data engineer, and research support</h3>
+<p align="center">
+  Full-time engineer and part-time research support bridging academic research and real-world analytics. Focused on information systems, data engineering, and digital transformation. Building open-source-based systems and on-premise infrastructure that support data sovereignty and better decisions. Analytical, collaborative, and always learning.
+</p>
 
-## About
+</break>
 
-- Learning **data infrastructure and platform** engineering
-- Open to talking about **self-hosting**
-- Projects: [github.com/RakhaHafishSetiawan](https://github.com/RakhaHafishSetiawan)
-- Experience: [linkedin.com/in/rakha-hafish-setiawan-5a3a06236](https://www.linkedin.com/in/rakha-hafish-setiawan-5a3a06236/)
-
-## Tech Stack
+<p align="center">
+  <a href="https://github.com/RakhaHafishSetiawan"><img src="https://img.shields.io/badge/Infra_Projects-GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=1F2937" alt="GitHub" /></a>
+  <a href="https://huggingface.co/rakhahafishsetiawan"><img src="https://img.shields.io/badge/AI%2FLLM_Projects-Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=FFD21E&labelColor=1F2937" alt="Hugging Face" /></a>
+  <a href="https://orcid.org/0009-0002-5501-6854"><img src="https://img.shields.io/badge/Publications_%26_Patents-ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white&labelColor=1F2937" alt="ORCID" /></a>
+  <a href="https://www.linkedin.com/in/rakha-hafish-setiawan-5a3a06236/"><img src="https://img.shields.io/badge/Experience-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1F2937" alt="LinkedIn" /></a>
+</p>
+  
+# Tech Stack
 
 | Category | Tech |
 |---|---|
@@ -25,28 +30,23 @@
 | **Security & Logging** | ![Falco](https://img.shields.io/badge/Falco-00AEC7?style=for-the-badge&logo=falco&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=gnometerminal&logoColor=white)|
 | **Cloud & Infrastructure** | ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white) ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white) ![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) ![Lenovo](https://img.shields.io/badge/ThinkCentre_M700_Tiny-E2231A?style=for-the-badge&logo=lenovo&logoColor=white) |
 
-## Statistics
+# Statistics
 
-### GitHub Contribution
-![](https://streak-stats.demolab.com/?user=RakhaHafishSetiawan&theme=dark&hide_border=false) 
-
----
-
-### Research Impact
-[![Scopus Profile](assets.svg)](https://www.scopus.com/authid/detail.uri?authorId=60214691490)
-
-
-## Publications and Patents
-
-### Articles
-
-- **Connected but not converting: a structural test of the digital divide Cascade across 514 Indonesian regions** — *Cogent Social Sciences*, 2026. [Link](https://www.tandfonline.com/doi/full/10.1080/23311886.2026.2763198)
-- **The Evolution of Bibliometric Research by Indonesian-Affiliated Scholars** — *The International Library and Information Review*, 2026. [Link](https://www.tandfonline.com/doi/full/10.1080/10572317.2026.2742291#abstract)
-- **Homophily in Southeast Asian University Collaborations: Evaluating Internationalization and Collaboration Through Bibliometric Collaboration Data** — *Cogent Education*, 2025. [Link](https://www.tandfonline.com/doi/full/10.1080/2331186X.2025.2590867)
-- **Automatic Humidity Monitoring System for Archive Preservation: Integration of Arduino with ISO 11799:2016 Standard** — *Knowledge Garden*, 2025. [Link](https://jkg.ub.ac.id/index.php/jkg/article/view/30/25)
-- **Inklusivitas Gender dalam Top Management pada Perguruan Tinggi Negeri di Indonesia** — *Mediasosian*, 2024. [Link](https://hal.science/hal-04564318v1/document)
-
-### Patents
-
-- **Sistem Otomasi Pengendalian Kelembaban Udara Untuk Preservasi Arsip Bahan Kertas** (IDD000081340). [PDKI Indonesia](https://pdki-indonesia.dgip.go.id/detail/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855)
-- **Prototipe Alat Asesmen Kelembaban Relatif untuk Asistensi Preservasi Arsip Berbasis Kertas** (IDD000080931). [PDKI Indonesia](https://pdki-indonesia.dgip.go.id/link/4130303230323430353838347c6469)
+<table align="center">
+  <tr>
+    <td align="center"><b>GitHub Contribution</b></td>
+    <td align="center"><b>Research Impact</b></td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://github.com/RakhaHafishSetiawan">
+        <img src="https://streak-stats.demolab.com/?user=RakhaHafishSetiawan&theme=dark&background=151515&border=C9D1D9&stroke=3A3A3A&ring=FF8C00&fire=FF8C00&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF8C00&sideLabels=FFFFFF&dates=9E9E9E&card_width=420" alt="GitHub Streak" width="420" />
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://www.scopus.com/authid/detail.uri?authorId=60214691490">
+        <img src="assets.svg?v=3" alt="Research Impact" width="420" />
+      </a>
+    </td>
+  </tr>
+</table>
