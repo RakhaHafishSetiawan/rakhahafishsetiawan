@@ -32,7 +32,7 @@
 
 ---
 
-### Scopus Profile
+### Research Impact
 [![Scopus Profile](assets.svg)](https://www.scopus.com/authid/detail.uri?authorId=60214691490)
 
 
