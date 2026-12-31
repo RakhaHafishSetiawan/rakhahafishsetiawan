@@ -1,5 +1,5 @@
 <h1 align="center">Rakha Hafish Setiawan</h1>
-<p align="center">Library and Information Science graduate and data engineer</p>
+<h3 align="center">Library and Information Science graduate and data engineer</h3>
 
 ## About
 
