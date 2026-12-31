@@ -24,6 +24,15 @@
 | **DevOps & Version Control** | ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Loki](https://img.shields.io/badge/Loki-F46800?style=for-the-badge&logo=grafana&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23FC6D26.svg?style=for-the-badge&logo=gitlab&logoColor=white) |
 | **Security & Logging** | ![Falco](https://img.shields.io/badge/Falco-00AEC7?style=for-the-badge&logo=falco&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=gnometerminal&logoColor=white)|
 | **Cloud & Infrastructure** | ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white) ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white) ![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) ![Lenovo](https://img.shields.io/badge/ThinkCentre_M700_Tiny-E2231A?style=for-the-badge&logo=lenovo&logoColor=white) |
+
+## Statistics
+### Research Impact
+
+| Metric | Value |
+|---|---|
+| **Profiles** | [![Scopus](https://img.shields.io/badge/Scopus-E9711C?style=for-the-badge&logo=scopus&logoColor=white)](https://www.scopus.com/authid/detail.uri?authorId=60214691490) [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-5501-6854) |
+| **Metrics** | ![Documents](https://img.shields.io/badge/Documents-3-E9711C?style=for-the-badge&logo=scopus&logoColor=white) ![Citations](https://img.shields.io/badge/Citations-2-E9711C?style=for-the-badge&logo=scopus&logoColor=white) ![h-index](https://img.shields.io/badge/h--index-1-E9711C?style=for-the-badge&logo=scopus&logoColor=white) |
+
 ## Certifications
 
 <table>
