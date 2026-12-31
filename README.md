@@ -14,9 +14,6 @@
   <a href="https://orcid.org/0009-0002-5501-6854">
     <img src="https://img.shields.io/badge/Publications_%26_Patents-ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white&labelColor=1F2937" alt="ORCID" />
   </a>
-  <a href="https://www.scopus.com/authid/detail.uri?authorId=60214691500">
-    <img src="https://img.shields.io/badge/Impact-Scopus-E9711C?style=for-the-badge&logo=elsevier&logoColor=white&labelColor=1F2937" alt="Scopus" />
-  </a>
   <a href="https://www.linkedin.com/in/rakha-hafish-setiawan-5a3a06236/">
     <img src="https://img.shields.io/badge/Experience-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1F2937" alt="LinkedIn" />
   </a>
@@ -55,7 +52,7 @@
       </a>
     </td>
     <td align="center" valign="middle">
-      <a href="https://www.scopus.com/authid/detail.uri?authorId=60214691490">
+      <a href="https://www.scopus.com/authid/detail.uri?authorId=60214691500">
         <img src="assets.svg?v=3" alt="Research Impact" width="420" />
       </a>
     </td>
